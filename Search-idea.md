@@ -13,5 +13,5 @@ Possibly create another application that can search this database, but if it is 
 ![Pealkirjata diagramm drawio](https://github.com/user-attachments/assets/7df75045-3c6b-49b1-9724-cb3769c6a586)
 
 
-Some good references:
+### Some good references:
 [https://arxiv.org/pdf/1906.12120](https://arxiv.org/pdf/1906.12120)
