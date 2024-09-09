@@ -17,4 +17,4 @@ Development of an LLM-Powered Moodle Plugin for Automated Project Validation and
 AI-DRIVEN REST API security framework (or uno-reverse AI-driven API security pen tester)
 
 
-[Weird search platform for sites to integrate with](https://github.com/krluik/masters-thesis/-/wikis/Thesis-topics/search-idea)
+[Weird search platform for sites to integrate with](https://github.com/KristjanLuik/masters-thesis/wiki/Search-idea)
