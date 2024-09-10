@@ -15,3 +15,5 @@ Possibly create another application that can search this database, but if it is 
 
 ### Some good references:
 [https://arxiv.org/pdf/1906.12120](https://arxiv.org/pdf/1906.12120)
+
+[How to build Multimodal Retrieval-Augmented Generation (RAG) with Gemini](https://www.youtube.com/watch?v=LF7I6raAIL4) (google already stealing my ideas) 
